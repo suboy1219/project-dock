@@ -1,5 +1,7 @@
 # ProjectDock
 
+**ProjectDock is a Windows project-based window manager that groups Unity, VS Code, terminals, browsers and File Explorer windows for quick switching between workspaces.**
+
 官网: [https://suboy1219.github.io/suboy](https://suboy1219.github.io/suboy)
 
 按项目给窗口分组的小工具：Unity、VSCode、资源管理器、终端、浏览器各归各位，
